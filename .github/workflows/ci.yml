@@ -11,7 +11,7 @@ jobs:
         uses: actions/setup-java@v5
         with:
           java-version: '25'
-          distribution: 'temurin
+          distribution: 'temurin'
       - name: checkout de compilados
         uses: actions/checkout
 
