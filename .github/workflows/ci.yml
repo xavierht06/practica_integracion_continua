@@ -8,12 +8,14 @@ jobs:
 
     steps:
       - name: Configurar JDK
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           java-version: '25'
-          distribution: 'temurin'
+          distribution: 'temurin
+      - name: checkout de compilados
+        uses: actions/checkout
 
-      - name: Compilar con jaca
+      - name: Compilar con javac
         run: |
           mkdir compilados
           javac -d compilados fuentes/com/iescastelar/*.java
