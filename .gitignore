@@ -1,3 +1,3 @@
-compilados/
+compilados
 *.class
-*.swp
+lib

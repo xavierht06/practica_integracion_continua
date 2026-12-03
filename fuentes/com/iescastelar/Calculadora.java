@@ -38,9 +38,9 @@ public class Calculadora {
      * @param b el segundo sumando
      * @return  la suma de {@code a} y {@code b}
      */
-    public Integer sumar(Integer a, Integer b) {
+     public Integer sumar(Integer a, Integer b) {
         return a + b;
-    }
+     }
 
     /**
      * Resta dos números enteros.
@@ -51,9 +51,9 @@ public class Calculadora {
      * @param b el sustraendo
      * @return  el resultado de restar {@code b} a {@code a}
      */
-    public Integer restar(Integer a, Integer b) {
-        return a + b; // ERROR INTENCIONADO: debería ser a - b
-    }
+  public Integer restar(Integer a, Integer b) {
+    return a + b; // ERROR INTENCIONADO: debería ser a - b
+  }
 
     /**
      * Comprueba si un número entero es par.
@@ -65,9 +65,9 @@ public class Calculadora {
      * @return       {@code true} si {@code numero} es par;
      *               {@code false} en caso contrario
      */
-    public Boolean esPar(Integer numero) {
-        return numero % 2 != 0; // ERROR INTENCIONADO: debería ser == 0
-    }
+  public Boolean esPar(Integer numero) {
+    return numero % 2 != 0; // ERROR INTENCIONADO: debería ser == 0
+  }
 
     /**
      * Concatena los números enteros desde {@code 0} hasta {@code n - 1}
