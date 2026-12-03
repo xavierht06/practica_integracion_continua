@@ -24,7 +24,7 @@ jobs:
       - name: Descargar CheckSyle
         run: |
           mkdir lib
-          curl -sSL -o lib/checkstyle.jar
+          curl -sSL -o lib/checkstyle.jar /
              "https://github.com/checkstyle/checkstyle/download/checkstyle-14.5.0/checksyle-14.5.0-all.jar"
       - name: Ejecutar CheckSyle
         run: |
