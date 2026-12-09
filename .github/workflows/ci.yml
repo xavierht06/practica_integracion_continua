@@ -23,4 +23,4 @@ jobs:
 
       - name: Ejecutar CheckSyle
         run: |
-          java -jar lib/checksyle.jar -c herramientas/checksyle.xml fuentes/com/iescastelar/*.java
+          java -jar lib/checkstyle.jar -c herramientas/checkstyle.xml fuentes/com/iescastelar/*.java
