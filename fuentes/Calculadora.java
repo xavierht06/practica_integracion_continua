@@ -25,7 +25,7 @@ package com.iescastelar;
  * comprobaciones de paridad. Se utiliza como proyecto base para las
  * prácticas de Integración Continua del módulo de Entornos de Desarrollo.</p>
  *
- * @author  Miguel Jaque Barbero (mjaqueb01@educarex.es) - IES Castelar
+ * @author  Xavier Hombrado Trenado (xhombradot01@educarex.es) iescastelar
  * @version 1.0
  * @since   1.0
  */
