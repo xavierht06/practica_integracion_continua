@@ -3,3 +3,6 @@ Compilar:
 
 Ejecutar: 
 	java -cp compilados com.iescastelar.DemoCalculadora
+
+para ejecutar el SpotBugs:
+	lib/spotbugs-4.10.5/bin/spotbugs -textui compilados
