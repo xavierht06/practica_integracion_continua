@@ -29,7 +29,7 @@ jobs:
           curl -sSL -o lib/spotbugs.tgz \
              "https://github.com/spotbugs/spotbugs/releases/download/4.10.5/spotbugs-4.10.5.tgz"
           mkdir -p lib/spotbugs
-          tar -xzf lib/spotbugs.tgz C lib/spotbugs --strip-components=1
+          tar -xzf lib/spotbugs.tgz -C lib/spotbugs --strip-components=1
           rm lib/spotbugs.tgz
 
       - name: Ejecutar CheckSyle
