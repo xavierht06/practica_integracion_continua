@@ -23,7 +23,7 @@ jobs:
 
       - name: Descargar CheckStyle y SpotBugs
         run: |
-          mkdir lib
+          mkdir -p lib
           curl -sSL -o lib/checkstyle.jar \
              "https://github.com/checkstyle/checkstyle/releases/download/checkstyle-14.5.0/checkstyle-14.5.0-all.jar"
           curl -sSL -o lib/spotbugs.tgz \
