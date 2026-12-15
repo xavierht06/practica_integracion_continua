@@ -46,20 +46,8 @@ jobs:
         run: |
          lib/spotbugs/bin/spotbugs -textui compilados
 
-      - name: Gererar documentación
-        run: |
-         javadoc -d docs -author -version fuentes/com/iescastelar/*.java
-
-      - name: Publicar documentación
-        uses: actions/upload-pages-artifact@v4
-        with:
-          path: docs
-
-      - name: Desplegar Pages de GitHub
-        uses: actions/deploy-pages@v5
-
       - name: Compilar y Ejecutar JUnit
         run: |
           javac -d compilados/ -cp compilados:lib/junit-platform-console-standalone-1.14.3.jar fuentes/com/iescastelar/tests/*.java
           java -jar lib/junit-platform-console-standalone-1.14.3.jar -cp compilados/ --scan-class-path
- 
+
